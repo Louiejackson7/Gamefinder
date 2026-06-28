@@ -1,0 +1,2 @@
+# Replace YOUR_PUBLISHER_ID with your actual AdSense publisher ID (numbers only, no ca-pub- prefix)
+google.com, pub-YOUR_PUBLISHER_ID, DIRECT, f08c47fec0942fa0
